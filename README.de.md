@@ -32,7 +32,7 @@ Die klassische Vorbereitung eines 3D-Drucks läuft meist starr und nicht adaptiv
 ## Schritt-für-Schritt-Ablauf
 1. **Adaptives Bed Mesh erzeugen**  
    Der Druckbereich wird mit einem Raster (beispielsweise 1 × 1 cm, oder angepasst an die jeweiligen Druckbedingungen) gescannt – erweitert um ein +5 mm großes Rechteck rund um den Bauteilschatten. Die ermittelten Kalibrierungswerte werden genau für diesen Druck gespeichert.  
-   ![Abbildung 1 – Adaptiver Kalibrierungs-Scan](assets/de/abb1-adaptive-scan.png)
+   ![Adaptive Calibration Scan](assets/Ajusting_En.jpeg)
 
 2. **Test- bzw. Purge-Linie extrudieren**  
    Nach der Kalibrierung wird die Düse aufgeheizt und eine Purge-Linie außerhalb des Druckbereichs erzeugt, um den Filamentfluss zu prüfen.  
@@ -43,24 +43,25 @@ Die klassische Vorbereitung eines 3D-Drucks läuft meist starr und nicht adaptiv
 
 4. **Z-Adjust-Test starten**  
    Über das Makro **„Z-Adjust Test“** wird der Drucker angewiesen, eine Probelinie genau im Druckbereich (+5 mm auf jeder Seite) zu erzeugen.  
-   ![Abbildung 3 – Z Adjust Card mit Z ADJUST TEST](assets/de/abb3-z-adjust-test.png)
+   ![Z-Adjust Test](assets/Z-Adjust_Test.jpeg)
 
 5. **Haftung & Höhe der ersten Schicht prüfen**  
    Der Bediener kontrolliert die Haftung zwischen Filament und Druckbett durch vorsichtiges Antasten. Vor dem Start des eigentlichen Drucks muss die Probelinie vom Druckbett entfernt werden.
 
 6. **Wert übernehmen (falls passend)**  
    Entspricht das Ergebnis den Anforderungen, wird das Makro **„Z adjust accept“** aktiviert. Der aktuelle Wert wird für den laufenden Druck gespeichert.  
-   ![Abbildung 4 – Z Adjust Card mit Z ADJUST ACCEPT](assets/de/abb4-z-adjust-accept.png)
+   ![Z-Adjust Accept](assets/Z-Adjust_Accept.jpeg)
 
-7. **Z-Offset feinjustieren (falls Korrektur nötig)**  
+   
+8. **Z-Offset feinjustieren (falls Korrektur nötig)**  
    - **„Z adjust down“** (Düse näher ans Druckbett): Wenn die Probelinie kaum haftet, sich leicht löst oder zu rund aufliegt.  
-     ![Abbildung 5 – Z Adjust Card mit Z ADJUST DOWN](assets/de/abb5-z-adjust-down.png)
+     ![Z-Adjust Down](assets/Z-Adjust_Down.jpeg)
    - **„Z adjust up“** (Düse weiter weg vom Druckbett): Wenn die Probelinie zu flach gequetscht ist, transparent wirkt oder sich schwer lösen lässt.  
-     ![Abbildung 6 – Z Adjust Card mit Z ADJUST UP](assets/de/abb6-z-adjust-up.png)
+     ![Z-Adjust Up](assets/Z-Adjust_Up.jpeg)
    - Über das Dropdown-Menü lassen sich Schritte von **0,05 bis 0,20 mm** wählen.  
    **Hinweis zu „Z ADJUST SKIP“:** Wenn du dir sicher bist, dass dein Drucker bereits gut kalibriert ist und du das Kalibrierungsverfahren für diesen Druck überspringen möchtest, drücke einfach die Taste **„Z ADJUST SKIP“**.
 
-8. **Druck fortsetzen**  
+9. **Druck fortsetzen**  
    Nach dem Bestätigen der Eingabe (z. B. mit der „Enter“-Taste auf der Tastatur oder dem entsprechenden Bestätigen-Button in der Weboberfläche) startet die Probelinie automatisch erneut. Passt das Ergebnis, geht es zurück zu Punkt 6, andernfalls zu Punkt 7. Erfahrungswerte aus der Praxis zeigen, dass meist zwei bis drei Durchgänge ausreichen.
 
 ## Danksagung
