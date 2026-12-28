@@ -32,7 +32,7 @@ The standard pre-print preparation workflow typically executes in a rigid, non-a
 ## Step-by-Step Procedure
 1. **Generate an Adaptive Bed Mesh**  
    Create an adaptive mesh confined to the part footprint (for example, utilizing a 1 × 1 cm grid density or parameters adapted to current print demands), extended by a +5 mm safety bounding margin around the part shadow.  
-   ![Adaptive calibration scan](assets/en/fig1-adaptive-scan.png)
+   ![Adaptive Calibration Scan](assets/Ajusting_En.jpeg)
 
 2. **Extrude Test / Purge Line**  
    Print a dedicated test or purge line adjacent to the print zone to verify positive extrusion and establish uniform initial filament flow.
@@ -42,20 +42,20 @@ The standard pre-print preparation workflow typically executes in a rigid, non-a
 
 4. **Initiate Z-Adjust Routine**  
    Open the control interface and trigger the **Z-Adjust Test** routine.  
-   ![Z-Adjust Test](assets/en/fig2-z-adjust-test.png)
+   ![Z-Adjust Test](assets/Z-Adjust_Test.jpeg)
 
 5. **Inspect First-Layer Height**  
    Carefully measure or visually verify the clearance and first-layer contact geometry.
 
 6. **Confirm Height (If Accurate)**  
    If the measured clearance meets specifications, save and finalize the offset using **Z adjust accept**.  
-   ![Z adjust accept](assets/en/fig3-z-adjust-accept.png)
+   ![Z-Adjust Accept](assets/Z-Adjust_Accept.jpeg)
 
 7. **Tune Offset (If Adjustment is Required)**  
    - If clearance is excessive, select **Z adjust down** to lower the nozzle closer to the build plate.
    - If clearance is restricted, select **Z adjust up** to elevate the nozzle away from the build plate.
    - Increments can be selected using the interface drop-down ranging from `0.05 mm` to `0.20 mm`.  
-   ![Z adjust down / up](assets/en/fig4-z-adjust-down-up.png)
+   ![Z-Adjust Down](assets/Z-Adjust_Down.jpeg)
 
    **Note on "Z ADJUST SKIP":** If you are confident that your printer is already well-calibrated and you want to skip the calibration procedure for this print, simply press the **"Z ADJUST SKIP"** button.
 
